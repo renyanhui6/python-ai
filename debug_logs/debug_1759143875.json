@@ -1,0 +1,158 @@
+[
+  {
+    "timestamp": "2025-09-29T19:04:39.086029",
+    "session_id": "debug_1759143875",
+    "event_type": "health_check",
+    "details": {
+      "timestamp": "2025-09-29T19:04:35.294301",
+      "overall_status": "unhealthy",
+      "checks": {
+        "network": {
+          "status": true,
+          "message": "network_ok",
+          "details": {
+            "status_code": 200
+          }
+        },
+        "openai_api": {
+          "status": false,
+          "message": "api_key_not_configured",
+          "details": {
+            "error": "OpenAI API密钥未配置"
+          }
+        },
+        "system_resources": {
+          "status": true,
+          "message": "psutil_not_available",
+          "details": {
+            "error": "psutil未安装，无法检查系统资源"
+          }
+        },
+        "dependencies": {
+          "status": false,
+          "message": "missing_dependencies",
+          "details": {
+            "available": [
+              "requests",
+              "numpy",
+              "matplotlib"
+            ],
+            "missing": [
+              "openai",
+              "pillow",
+              "torch",
+              "transformers",
+              "diffusers",
+              "pyyaml",
+              "tqdm"
+            ]
+          }
+        },
+        "config": {
+          "status": true,
+          "message": "config_ok",
+          "details": {
+            "missing_sections": [],
+            "available_sections": [
+              "openai",
+              "stable_diffusion",
+              "default",
+              "debug"
+            ]
+          }
+        }
+      },
+      "failed_checks": [
+        "openai_api",
+        "dependencies"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-09-29T19:07:09.880864",
+    "session_id": "debug_1759143875",
+    "event_type": "auto_fix",
+    "details": {
+      "timestamp": "2025-09-29T19:04:39.087086",
+      "fixes_attempted": [
+        "openai_api",
+        "dependencies"
+      ],
+      "fixes_successful": [
+        "dependencies"
+      ],
+      "fixes_failed": [
+        "openai_api"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-09-29T19:07:19.337530",
+    "session_id": "debug_1759143875",
+    "event_type": "health_check",
+    "details": {
+      "timestamp": "2025-09-29T19:07:09.881887",
+      "overall_status": "unhealthy",
+      "checks": {
+        "network": {
+          "status": true,
+          "message": "network_ok",
+          "details": {
+            "status_code": 200
+          }
+        },
+        "openai_api": {
+          "status": false,
+          "message": "api_key_not_configured",
+          "details": {
+            "error": "OpenAI API密钥未配置"
+          }
+        },
+        "system_resources": {
+          "status": true,
+          "message": "psutil_not_available",
+          "details": {
+            "error": "psutil未安装，无法检查系统资源"
+          }
+        },
+        "dependencies": {
+          "status": false,
+          "message": "missing_dependencies",
+          "details": {
+            "available": [
+              "requests",
+              "openai",
+              "torch",
+              "transformers",
+              "diffusers",
+              "tqdm",
+              "numpy",
+              "matplotlib"
+            ],
+            "missing": [
+              "pillow",
+              "pyyaml"
+            ]
+          }
+        },
+        "config": {
+          "status": true,
+          "message": "config_ok",
+          "details": {
+            "missing_sections": [],
+            "available_sections": [
+              "openai",
+              "stable_diffusion",
+              "default",
+              "debug"
+            ]
+          }
+        }
+      },
+      "failed_checks": [
+        "openai_api",
+        "dependencies"
+      ]
+    }
+  }
+]

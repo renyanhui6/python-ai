@@ -1,0 +1,30 @@
+2025-09-29 19:04:35,287 - WARNING - OpenAI API密钥未设置或使用默认值
+2025-09-29 19:04:35,287 - WARNING - PyTorch不可用，Stable Diffusion功能被禁用
+2025-09-29 19:04:35,288 - WARNING - 生成器 'openai' 不可用
+2025-09-29 19:04:35,289 - WARNING - 生成器 'stable_diffusion' 不可用
+2025-09-29 19:04:35,293 - INFO - 开始系统诊断...
+2025-09-29 19:04:39,087 - INFO - 发现问题，尝试自动修复...
+2025-09-29 19:04:39,087 - INFO - 检测到API密钥问题，提供配置指导...
+2025-09-29 19:04:39,087 - INFO - 1. 访问 https://platform.openai.com/api-keys 获取API密钥
+2025-09-29 19:04:39,087 - INFO - 2. 在config.yaml文件中设置openai.api_key
+2025-09-29 19:04:39,087 - INFO - 3. 确保API密钥有足够的配额
+2025-09-29 19:04:39,087 - INFO - 4. 重新启动程序以加载新配置
+2025-09-29 19:04:39,087 - WARNING - 修复失败: openai_api
+2025-09-29 19:04:39,087 - INFO - 尝试自动安装缺失的依赖包: ['openai', 'pillow', 'torch', 'transformers', 'diffusers', 'pyyaml', 'tqdm']
+2025-09-29 19:04:39,087 - INFO - 安装包: openai
+2025-09-29 19:04:53,966 - INFO - 安装包: pillow
+2025-09-29 19:04:55,329 - INFO - 安装包: torch
+2025-09-29 19:06:33,729 - INFO - 安装包: transformers
+2025-09-29 19:06:56,528 - INFO - 安装包: diffusers
+2025-09-29 19:07:06,619 - INFO - 安装包: pyyaml
+2025-09-29 19:07:08,277 - INFO - 安装包: tqdm
+2025-09-29 19:07:09,880 - INFO - 依赖包安装完成
+2025-09-29 19:07:09,880 - INFO - 成功修复问题: dependencies
+2025-09-29 19:07:09,881 - INFO - 修复完成，重新检查系统状态...
+2025-09-29 19:07:55,776 - WARNING - OpenAI API密钥未设置或使用默认值
+2025-09-29 19:08:02,743 - INFO - 正在加载Stable Diffusion模型: stabilityai/stable-diffusion-xl-base-1.0
+2025-09-29 19:08:05,841 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-29 19:08:05,855 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-29 19:08:06,725 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-29 19:08:06,892 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-29 19:08:06,958 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`

@@ -1,0 +1,27 @@
+# 批量生成示例提示词文件
+# 每行一个提示词，# 开头的行为注释
+
+# 动物类
+一只可爱的小猫坐在彩虹上
+cute puppy playing in a flower field
+熊猫吃竹子的温馨场景
+
+# 风景类
+夕阳下的山脉和湖泊
+futuristic cityscape at night with neon lights
+森林中的小径，阳光透过树叶
+
+# 人物类
+portrait of a wise old wizard with a long beard
+优雅的舞者在月光下起舞
+cyberpunk style character with glowing eyes
+
+# 抽象艺术
+geometric patterns with vibrant colors
+抽象的宇宙星云图案
+minimalist design with flowing lines
+
+# 科幻主题
+space station orbiting a distant planet
+未来机器人在废墟中行走
+alien landscape with strange plants

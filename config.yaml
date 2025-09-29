@@ -1,0 +1,29 @@
+# 图片生成智能体配置文件
+
+# OpenAI配置
+openai:
+  api_key: "your_openai_api_key_here"  # 在这里填入你的OpenAI API密钥
+  model: "dall-e-3"
+  quality: "standard"  # standard 或 hd
+  size: "1024x1024"    # 1024x1024, 1792x1024, 或 1024x1792
+
+# Stable Diffusion配置 (本地)
+stable_diffusion:
+  model_id: "stabilityai/stable-diffusion-xl-base-1.0"
+  use_gpu: true
+  num_inference_steps: 50
+  guidance_scale: 7.5
+  
+# 默认设置
+default:
+  backend: "openai"  # openai 或 stable_diffusion
+  output_dir: "./generated_images"
+  max_retries: 3
+  timeout: 300  # 秒
+  
+# 调试设置
+debug:
+  enable_logging: true
+  log_level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  save_debug_info: true
+  auto_retry: true
